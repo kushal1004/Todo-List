@@ -1,0 +1,60 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background-color: #262626;
+  color: antiquewhite;
+}
+.logo-image{
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  margin-right: 80%;
+  margin-top: 45px;
+}
+.todo{
+    margin-left: 32%;
+    margin-top: 35px;
+    width: 41%;
+    padding: 15px;
+}
+.todo:hover{
+    box-shadow: 0 0 5px rgb(43, 226, 211);
+}
+.todo-grid,
+.todo-input-grid {
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 10px;
+  row-gap: 10px;
+  align-items: center;
+}
+
+.todo-input-grid {
+  margin-bottom: 10px;
+  align-items: stretch;
+}
+
+.name-input,
+.due-date-input {
+  border: none;
+  font-size: 15px;
+  padding: 6px;
+}
+
+.add-todo-button {
+  background-color: green;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.delete-todo-button {
+  background-color: darkred;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
